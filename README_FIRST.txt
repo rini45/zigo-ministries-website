@@ -1,24 +1,26 @@
-ZIGO MINISTRIES / ZION MIRACLE HARVEST CHURCH WEBSITE
+ZIGO MINISTRIES WEBSITE — UPDATED PACKAGE
 
-START HERE
-1. Open index.html in a browser to preview the website.
-2. Keep the assets folder beside index.html; do not move or rename individual files unless you also update the paths in index.html.
-3. Upload the contents of this folder (index.html and assets/) into the root of your GitHub Pages repository.
-4. The homepage photo strip is now connected to selected uploaded photos. Other photos are sorted into folders for future sections.
+UPLOAD
+1. Keep index.html and the complete assets folder together in the ROOT of your GitHub repository.
+2. Upload/replace index.html and upload the assets folder, preserving all subfolders.
+3. Enable GitHub Pages from main / (root).
 
-ASSET FOLDERS
-- assets/hero: congregation and church-hall photos
-- assets/worship: worship team, keyboard and preaching photos
-- assets/fellowship: congregation and community fellowship
-- assets/people: group portrait and individual portrait
-- assets/events/posters: event and Bible study posters
-- assets/bible-study: Bible and study group photos
+ASSETS
+- assets/hero: homepage and church gathering images
+- assets/worship: worship and preaching photos
+- assets/bible-study: Bible and study images
 - assets/youth: youth activities
-- assets/media: uploaded video
+- assets/fellowship: fellowship images
+- assets/events: anniversary and programme images/posters
+- assets/people: church people images
+- assets/media: uploaded MP4 video
 
-NOTES
-- No separate church logo was identifiable in the supplied files; the website currently uses a text wordmark.
-- The event posters are stored as assets and are not yet connected to event cards.
-- The uploaded video is stored in assets/media but is not embedded because its intended placement and any public streaming/privacy permissions have not been confirmed.
-- Existing site copy includes sample content and placeholder functionality (including prayer form, giving, livestream and contact details). Verify and implement these before publishing as live features.
-- Review service times, church names, addresses, phone/email, event dates, giving details and livestream links with the church before publishing.
+IMPORTANT CONTENT NOTES
+- The circular ZIGO mark in the header is a temporary website emblem drawn in SVG, not a confirmed official church logo. Replace it with the church's approved logo when available.
+- Church names and the two sets of service times shown were taken from previously supplied church information; please reconfirm before public launch.
+- Map buttons open Google Maps SEARCH results for the known church/locality names. Exact street addresses and verified pins have not yet been supplied, so no exact address is claimed.
+- Phone, email, pastor/leadership biographies, upcoming event dates, giving/payment details, individual sermon URLs and secure prayer-request submission are not invented. Add only verified information.
+- The prayer section intentionally does not collect or transmit personal information.
+- The site includes the YouTube channel link: https://www.youtube.com/@zionmiracleharvest1999
+
+Official logo: assets/brand/zigo-logo.png (provided by the church). Keep this folder when uploading to GitHub.
