@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zion Miracle Harvest Church | ZIGO Ministries</title>
+<meta name="description" content="Zion Miracle Harvest Church, part of ZIGO Ministries. Worship, Word, prayer, community and mission.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&display=swap">
+<style>
+:root{--ink:#060b1a;--ink2:#0b1636;--blue:#1b3df5;--gold1:#f8e7a8;--gold2:#e2b858;--paper:#dfe6f0;--paper-ink:#14203d;--text:#eef1fa;--muted:#9aa6c4;--glass:rgba(255,255,255,.04);--line:rgba(255,255,255,.12);
+--font:"Instrument Sans",system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,var(--ink),var(--ink2) 60%,var(--ink));color:var(--text);font:400 1rem/1.7 var(--font)}
+h1,h2,h3{font-weight:500;letter-spacing:-.03em;line-height:1.12;margin:0 0 .6em}
+h1{font-size:clamp(2.4rem,7vw,4.6rem)}h2{font-size:clamp(1.7rem,4vw,2.7rem)}h3{font-size:1.05rem;letter-spacing:-.01em}
+p{margin:0 0 1em;color:var(--muted);max-width:56ch}a{color:inherit}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+section{padding:clamp(3rem,7vw,5.5rem) 0}
+.tag{display:inline-block;font-size:.8rem;padding:.25rem .8rem;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--text);margin-bottom:1rem}
+.pill{display:inline-flex;align-items:center;gap:.9rem;padding:.35rem .35rem .35rem 1.6rem;border-radius:999px;border:1px solid var(--line);background:linear-gradient(90deg,var(--gold1),var(--gold2));color:#2a2108;font-size:.82rem;font-weight:500;text-decoration:none;letter-spacing:.02em;border:0;cursor:pointer;font-family:inherit}
+.pill i{font-style:normal;width:2rem;height:2rem;border-radius:50%;background:rgba(0,0,0,.82);color:var(--gold1);display:grid;place-items:center;font-size:.9rem;transition:transform .2s}
+.pill:hover i{transform:rotate(45deg)}
+.pill.dark{background:rgba(0,0,0,.6);color:var(--text);border:1px solid var(--line)}.pill.dark i{background:var(--gold2);color:#111}
+header{position:sticky;top:0;z-index:20;background:rgba(6,11,26,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{text-decoration:none;font-weight:500;letter-spacing:-.01em}
+nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0;font-size:.9rem;color:var(--muted)}
+nav a{text-decoration:none}nav a:hover{color:var(--gold1)}
+.menu-btn{display:none;background:var(--glass);border:1px solid var(--line);color:inherit;border-radius:999px;padding:.4rem 1rem;font:inherit;font-size:.9rem}
+@media (max-width:900px){.menu-btn{display:block}nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--ink);padding:1rem 1.25rem 1.5rem;border-bottom:1px solid var(--line)}nav.open{display:block}nav ul{flex-direction:column;gap:1rem}}
+.hero{text-align:center;padding:clamp(4rem,11vw,8rem) 0 3rem;background:radial-gradient(700px 360px at 50% 0,rgba(27,61,245,.35),transparent 70%)}
+.hero p{margin:0 auto 1.8rem;font-size:1.1rem}
+.hero .acts{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.strip{display:grid;grid-template-columns:repeat(5,1fr);gap:.8rem;margin:3rem 0 0}
+.strip div{aspect-ratio:3/4;border-radius:18px;border:1px solid var(--line);background:linear-gradient(160deg,#18265a,#0a1230);display:grid;place-items:end start;padding:.8rem;font-size:.75rem;color:var(--muted)}
+.strip div:nth-child(even){margin-top:1.5rem}
+
+.strip img{display:block;width:100%;height:100%;min-width:0;object-fit:cover;aspect-ratio:3/4;border-radius:18px;border:1px solid var(--line);}
+@media (max-width:700px){.strip img:nth-child(n+4){display:none}}
+
+@media (max-width:700px){.strip{grid-template-columns:repeat(3,1fr)}.strip div:nth-child(n+4){display:none}}
+.chips{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:2.5rem}
+.chip{border:1px solid var(--line);background:var(--glass);border-radius:18px;padding:1rem 1.6rem;text-align:center;min-width:150px}
+.chip b{display:block;font-weight:500;font-size:1.7rem;letter-spacing:-.02em}.chip span{font-size:.8rem;color:var(--muted)}
+.panel{position:relative;background:var(--blue);border-radius:22px;padding:clamp(1.5rem,4vw,3.2rem);display:grid;grid-template-columns:1fr 1.1fr;gap:2rem;align-items:center}
+.panel::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);border:14px solid transparent;border-top-color:var(--ink);border-bottom:0}
+.panel p{color:#d3dbff}
+.panel .tag{background:#fff;color:var(--blue);border:0}
+@media (max-width:820px){.panel{grid-template-columns:1fr}}
+.rows{display:grid;gap:.7rem}
+.row{display:flex;gap:.9rem;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:.7rem}
+.av{flex:none;width:58px;height:58px;border-radius:10px;background:linear-gradient(150deg,#7c93ff,#0f1f8f);display:grid;place-items:center;font-size:.8rem}
+.row h3{margin:0 0 .1em;font-size:.98rem}.row p{margin:0;font-size:.82rem;color:#cdd6ff}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 1rem}
+.tabs button{border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;border-radius:999px;padding:.3rem .9rem;font:inherit;font-size:.82rem;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:#fff;color:var(--blue)}
+.phone{width:min(210px,60%);aspect-ratio:9/18;margin:0 auto;border-radius:32px;border:6px solid #1d2748;background:linear-gradient(170deg,#1c2a63,#0a1030);padding:1.2rem .9rem;position:relative;box-shadow:0 30px 60px -20px rgba(27,61,245,.6)}
+.phone::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:60px;height:14px;border-radius:9px;background:#05081a}
+.phone .pl{margin:2.2rem 0 .8rem;aspect-ratio:16/9;border-radius:10px;background:#0a1030;display:grid;place-items:center;border:1px solid var(--line)}
+.phone .pl i{width:34px;height:34px;border-radius:50%;background:var(--gold2);display:grid;place-items:center;color:#111;font-style:normal;font-size:.8rem}
+.phone p{font-size:.78rem;margin:0 0 .5rem;color:var(--text)}.phone .ln{height:6px;border-radius:3px;background:var(--line);margin:.4rem 0}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+.paper{background:var(--paper);color:var(--paper-ink)}
+.paper h2{text-align:center}.paper p{color:#4b5878;margin-left:auto;margin-right:auto;text-align:center}
+.paper .tag{background:rgba(27,61,245,.08);color:var(--blue);border-color:transparent;display:block;width:max-content;margin:0 auto 1rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.pc{background:#f6f8fc;border-radius:16px;padding:.7rem .7rem 1rem;text-align:center;box-shadow:0 8px 24px -16px rgba(20,32,61,.3)}
+.pc .im{aspect-ratio:16/10;border-radius:10px;background:linear-gradient(150deg,#1b2a66,#070d24);margin-bottom:.8rem;display:grid;place-items:center}
+.pc .im i{width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-style:normal;display:grid;place-items:center;font-size:.7rem}
+.pc h3{padding:0 .5rem;margin-bottom:.5rem}.pc p{font-size:.85rem;margin:0 auto .8rem;color:#4b5878}
+.mini{display:inline-block;background:#0b1126;color:#fff;font-size:.75rem;padding:.35rem 1.4rem;border-radius:8px;text-decoration:none}
+.center{text-align:center;margin-top:2.2rem}
+.card{border:1px solid var(--line);background:var(--glass);border-radius:18px;padding:1.4rem}
+.times div{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.times dd{margin:0;color:var(--muted)}.times dl{margin:0}
+label{display:block;font-size:.9rem;margin:1rem 0 .3rem}
+input,textarea{width:100%;padding:.75rem .9rem;border:1px solid var(--line);border-radius:12px;background:var(--glass);color:inherit;font:inherit}
+.check{display:flex;gap:.6rem;align-items:flex-start;color:var(--muted)}.check input{width:auto;margin-top:.4rem}
+.note{font-size:.88rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:3rem 0 2rem;background:var(--ink)}
+footer ul{list-style:none;padding:0;margin:0;color:var(--muted);font-size:.92rem}footer li{margin:.4rem 0}footer a{text-decoration:none}footer a:hover{color:var(--gold1)}
+.fine{margin-top:2rem;font-size:.85rem;color:var(--muted)}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom,0px));background:rgba(6,11,26,.92);backdrop-filter:blur(10px);display:none;z-index:15;justify-content:center}
+@media (max-width:640px){.bar{display:flex}body{padding-bottom:72px}}
+.yt{border:1px solid var(--line);border-radius:26px;padding:clamp(1.5rem,4vw,3.2rem);background:radial-gradient(500px 300px at 90% 0,rgba(255,93,143,.3),transparent 70%),radial-gradient(500px 340px at 0 100%,rgba(27,61,245,.4),transparent 70%),var(--glass)}
+.yt .grad{background:linear-gradient(90deg,var(--gold1),#ff5d8f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.yt .chips{justify-content:flex-start;margin:1.5rem 0}
+.ex a.card{display:block;text-decoration:none;transition:border-color .2s}.ex a.card:hover{border-color:var(--gold2)}.ex a.card p{margin:0}
+main.sub>section{padding-top:clamp(3rem,7vw,5rem)!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="logo" href="#top">Zion Miracle Harvest Church</a>
+ <button class="menu-btn" id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+ <nav id="nav" aria-label="Main"><ul>
+  <li><a href="#top">Home</a></li><li><a href="#about">About</a></li><li><a href="#sermons">Sermons</a></li><li><a href="#live">Live</a></li><li><a href="#ministries">Ministries</a></li><li><a href="#churches">Churches</a></li><li><a href="#youth">Youth</a></li><li><a href="#prayer">Prayer</a></li><li><a href="#give">Give</a></li><li><a href="#contact">Contact</a></li>
+ </ul></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+ 
+ <h1>Come as you are.<br>Leave changed.</h1>
+ <p>Zion Miracle Harvest Church is a family built on worship, the Word, prayer, community and mission. There is a place for you here.</p>
+ <div class="acts"><a class="pill" href="#visit">Plan your visit <i>↗</i></a><a class="pill dark" href="#sermons">Watch a sermon <i>↗</i></a></div>
+ <div class="strip" aria-label="Life at Zion">
+  <img src="assets/hero/congregation_service_01.webp" alt="Church congregation gathered for worship" loading="lazy">
+  <img src="assets/worship/worship_team.webp" alt="Worship team leading the congregation" loading="lazy">
+  <img src="assets/hero/church_hall_wide.webp" alt="Church auditorium" loading="lazy">
+  <img src="assets/events/heavenly_armies_anniversary.webp" alt="Heavenly Armies anniversary gathering" loading="lazy">
+  <img src="assets/fellowship/community_meal_fellowship.webp" alt="Church community sharing a meal" loading="lazy">
+</div>
+ <div class="chips">
+  <div class="chip"><b>4</b><span>Churches in ZIGO Ministries</span></div>
+  <div class="chip"><b>7</b><span>Ministries to join</span></div>
+  <div class="chip"><b>Live</b><span>Worship online</span></div>
+ </div>
+ <div class="center"><a class="pill" href="#events">Upcoming events <i>↗</i></a></div>
+</div></div>
+
+<section id="explore" class="ex" style="padding-top:0"><div class="wrap"><h2>Explore Zion</h2><div class="grid" id="exg" style="margin-top:1.5rem"></div></div></section>
+
+<section id="sermons"><div class="wrap"><div class="panel">
+ <div>
+  <span class="tag">Sermons</span>
+  <h2>Watch the Word</h2>
+  <p>Messages from our pulpit, with the scripture and the speaker. Watch when you can, as often as you like.</p>
+  <div class="tabs" id="stabs" role="group" aria-label="Filter sermons"></div>
+  <a class="pill dark" href="#live">Watch latest service <i>↗</i></a>
+  <p class="note" style="color:#cdd6ff;margin-top:1rem">Sample titles. Real sermons are added through the church admin.</p>
+ </div>
+ <div class="rows" id="srows"></div>
+</div></div></section>
+
+<section id="live"><div class="wrap split">
+ <div><span class="tag">Online</span><h2>Join us online, wherever you are.</h2><p>Watch our Sunday service live, or catch the latest one afterwards. Your livestream link will go here.</p><a class="pill" href="#visit">Service times <i>↗</i></a></div>
+ <div class="phone" role="img" aria-label="Livestream preview"><div class="pl"><i>▶</i></div><p>Sunday service</p><div class="ln"></div><div class="ln" style="width:70%"></div></div>
+</div></section>
+
+<section id="visit"><div class="wrap split">
+ <div><span class="tag">Plan your visit</span><h2>Your first Sunday should feel easy.</h2><p>Come a few minutes early, sit anywhere, and someone will welcome you. Children and youth are part of every service.</p><a class="pill" href="#churches">Find a location <i>↗</i></a></div>
+ <div class="card times"><h3>Service times</h3><dl id="times"></dl></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+ <span class="tag">About</span><h2>Worship. Word. Prayer. Community. Mission.</h2>
+ <div class="grid" style="margin-top:1.5rem">
+  <div class="card"><h3>Vision</h3><p>A family growing in the Word and sent to serve.</p></div>
+  <div class="card"><h3>Mission</h3><p>To worship, teach Scripture, pray for one another and plant churches.</p></div>
+  <div class="card"><h3>Values</h3><p>Faith, humility, generosity and care for every member.</p></div>
+ </div>
+ <p class="note">Sample wording. Replace with the church’s own statements.</p>
+</div></section>
+
+<section class="paper" id="ministries"><div class="wrap">
+ <span class="tag">Ministries</span><h2>Find your place to belong</h2>
+ <p>Seven ways to grow, serve and be cared for. Andrews Ministry is our own Gospel Mission Team.</p>
+ <div class="grid" id="min"></div>
+ <div class="center"><a class="pill dark" style="background:var(--blue);color:#fff" href="#contact">Ask about a ministry <i>↗</i></a></div>
+</div></section>
+
+<section id="events"><div class="wrap">
+ <span class="tag">Events</span><h2>Upcoming events</h2>
+ <div class="grid" id="egrid" style="margin-top:1.5rem"></div>
+</div></section>
+
+<section id="churches" style="padding-top:0"><div class="wrap">
+ <span class="tag">ZIGO Ministries</span><h2>One family. Many places.</h2>
+ <div class="grid" id="cgrid" style="margin-top:1.5rem"></div>
+</div></section>
+
+<section id="youth" style="padding-top:0"><div class="wrap"><div class="yt">
+ <span class="tag">Zion English Church, for youth</span>
+ <h2>Real faith. <span class="grad">Real friends.</span></h2>
+ <p>Zion English Church is made for young people. Come for the worship, stay for the people who care about you.</p>
+ <div class="chips"><div class="chip"><b>Sunday service</b><span>Add time</span></div><div class="chip"><b>Youth meeting</b><span>Add time</span></div></div>
+ <div class="grid">
+  <div class="card"><h3>Worship</h3><p>Music and singing in English. Join in, or just listen.</p></div>
+  <div class="card"><h3>The Word</h3><p>Short, clear teaching from the Bible about real life.</p></div>
+  <div class="card"><h3>People</h3><p>Someone will say hi. Sit with friends or meet new ones.</p></div>
+ </div>
+ <p class="note" style="margin-top:1rem">Sample wording. Address, age range and times to be added by the church.</p>
+ <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1rem"><a class="pill" href="#visit">Plan your visit <i>↗</i></a><a class="pill dark" href="#prayer">Message the youth team <i>↗</i></a></div>
+</div></div></section>
+
+<section id="heavenly-armies" style="padding-top:0"><div class="wrap">
+ <span class="tag">Zion Miracle Harvest Church</span>
+ <h2>Heavenly Armies</h2>
+ <p>A short description of Heavenly Armies will go here: who it is for and what it does.</p>
+ <div class="grid" style="margin-top:1.5rem">
+  <div class="card"><h3>About</h3><p>Add what Heavenly Armies is.</p></div>
+  <div class="card"><h3>Who can join</h3><p>Add age group or who it is for.</p></div>
+  <div class="card"><h3>When we meet</h3><p>Add day, time and place.</p></div>
+  <div class="card"><h3>Leader</h3><p>Add name and contact.</p></div>
+ </div>
+ <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem"><a class="pill" href="#contact">Get in touch <i>↗</i></a><a class="pill dark" href="#ministries">All ministries <i>↗</i></a></div>
+</div></section>
+
+<section id="prayer"><div class="wrap split">
+ <div><span class="tag">Prayer</span><h2>You don’t have to pray alone.</h2><p>Share what you are carrying. Our prayer team reads every request, and requests are never made public.</p></div>
+ <form class="card" id="pf" novalidate>
+  <label for="pn">Name (optional)</label><input id="pn" autocomplete="name">
+  <label for="pr">Prayer request</label><textarea id="pr" rows="4"></textarea>
+  <label class="check"><input type="checkbox" id="pc"> I agree that the prayer team may read this request.</label>
+  <p class="note" id="pmsg" role="status" style="margin-top:1rem"></p>
+  <button class="pill" type="submit">Request prayer <i>↗</i></button>
+ </form>
+</div></section>
+
+<section id="give" style="padding-top:0"><div class="wrap card" style="padding:clamp(1.5rem,4vw,3rem)">
+ <h2>Give with purpose.</h2><p>Your giving supports worship, outreach and church planting. Give only as you are led. Online giving details will be added by the church office.</p>
+ <a class="pill dark" href="#contact">Ask about giving <i>↗</i></a>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap"><h2>Contact</h2><p>Phone, email and office hours will appear here once the church adds them.</p></div></section>
+</main>
+
+<footer><div class="wrap">
+ <div class="grid">
+  <div><h3>ZIGO Ministries</h3><ul id="fch"></ul></div>
+  <div><h3>Explore</h3><ul><li><a href="#about">About</a></li><li><a href="#sermons">Sermons</a></li><li><a href="#ministries">Ministries</a></li><li><a href="#events">Events</a></li><li><a href="#heavenly-armies">Heavenly Armies</a></li></ul></div>
+  <div><h3>Help</h3><ul><li><a href="#prayer">Prayer</a></li><li><a href="#give">Give</a></li><li><a href="#contact">Contact</a></li></ul></div>
+ </div>
+ <div class="fine">© ZIGO Ministries / Zion Miracle Harvest Church</div>
+</div></footer>
+<div class="bar"><a class="pill" href="#visit">Plan your visit <i>↗</i></a></div>
+
+<script>
+var D={
+ times:[["Sunday service","Add time"],["Mid-week service","Add time"],["Prayer meeting","Add time"]],
+ ministries:[["Ladies Ministry","Fellowship, study and support for women."],["Andrews Ministry","Our Gospel Mission Team, taking the message out."],["Prayer Ministry","Intercession for the church and the city."],["Youth Ministry","Teaching and friendship for young people."],["Sunday School","Bible lessons for children."],["Churches","Sister churches, missions and church planting."],["Bible Study Online","Study Scripture with us from anywhere."]],
+ sermons:[["Sample sermon title","Speaker name, Sunday","Faith"],["Sample sermon title","Speaker name, Sunday","Prayer"],["Sample sermon title","Speaker name, Sunday","Family"],["Sample sermon title","Speaker name, Sunday","Faith"]],
+ events:[["Youth Night","Date to be announced","6:30 PM"],["Conference","Date to be announced","Time to be announced"],["Community Prayer","Date to be announced","Time to be announced"]],
+ churches:["Zion Miracle Harvest Church","Zion Full Gospel Church","Zion English Church","Zion Kariyappanahalli"]
+};
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!==undefined)e.textContent=h;return e}
+var tl=document.getElementById("times");
+D.times.forEach(function(t){var r=el("div");r.appendChild(el("dt","",t[0]));r.appendChild(el("dd","",t[1]));tl.appendChild(r)});
+var mg=document.getElementById("min");
+D.ministries.forEach(function(m){var c=el("div","pc"),im=el("div","im"),i=el("i","","✦");im.appendChild(i);c.appendChild(im);c.appendChild(el("h3","",m[0]));c.appendChild(el("p","",m[1]));var a=el("a","mini","Contact us");a.href="#contact";c.appendChild(a);mg.appendChild(c)});
+var eg=document.getElementById("egrid");
+D.events.forEach(function(e){var c=el("div","card");c.appendChild(el("h3","",e[0]));c.appendChild(el("p","",e[1]+", "+e[2]));eg.appendChild(c)});
+var cg=document.getElementById("cgrid"),fc=document.getElementById("fch");
+D.churches.forEach(function(n){var c=el("div","card");c.appendChild(el("h3","",n));c.appendChild(el("p","","Address and service times to be added."));cg.appendChild(c);var li=el("li"),a=el("a","",n);a.href="#churches";li.appendChild(a);fc.appendChild(li)});
+var cats=["All"].concat(Array.from(new Set(D.sermons.map(function(s){return s[2]})))),tabs=document.getElementById("stabs"),sr=document.getElementById("srows"),cur="All";
+function render(){sr.textContent="";D.sermons.forEach(function(s){if(cur!=="All"&&s[2]!==cur)return;var r=el("div","row");r.appendChild(el("div","av","▶"));var d=el("div");d.appendChild(el("h3","",s[0]));d.appendChild(el("p","",s[1]+", "+s[2]));r.appendChild(d);sr.appendChild(r)});
+Array.prototype.forEach.call(tabs.children,function(b){b.setAttribute("aria-pressed",b.textContent===cur)})}
+cats.forEach(function(k){var b=el("button","",k);b.type="button";b.onclick=function(){cur=k;render()};tabs.appendChild(b)});render();
+var ex=document.getElementById("exg");
+[["About","Our vision, mission and values","about"],["Sermons","Watch the Word","sermons"],["Join online","Sunday service, live","live"],["Plan your visit","Times and what to expect","visit"],["Ministries","Seven ways to belong","ministries"],["Events","What is coming up","events"],["Churches","The four ZIGO churches","churches"],["Youth","Zion English Church","youth"],["Heavenly Armies","Our Heavenly Armies page","heavenly-armies"],["Prayer","Ask for prayer","prayer"],["Give","Support the mission","give"],["Contact","Get in touch","contact"]].forEach(function(x){var a=el("a","card");a.href="#"+x[2];a.appendChild(el("h3","",x[0]));a.appendChild(el("p","",x[1]));ex.appendChild(a)});
+var PG=["sermons","live","visit","about","ministries","events","churches","youth","heavenly-armies","prayer","give","contact"];
+function route(){var h=location.hash.slice(1);if(PG.indexOf(h)<0)h="home";var home=h==="home";
+ document.querySelector(".hero").style.display=home?"":"none";document.getElementById("explore").style.display=home?"":"none";
+ document.getElementById("top").classList.toggle("sub",!home);
+ PG.forEach(function(p){document.getElementById(p).style.display=(p===h)?"":"none"});
+ window.scrollTo(0,0)}
+addEventListener("hashchange",route);route();
+var mb=document.getElementById("mb"),nv=document.getElementById("nav");
+mb.onclick=function(){var o=nv.classList.toggle("open");mb.setAttribute("aria-expanded",o)};
+nv.addEventListener("click",function(e){if(e.target.tagName==="A"){nv.classList.remove("open");mb.setAttribute("aria-expanded","false")}});
+document.getElementById("pf").onsubmit=function(e){e.preventDefault();var m=document.getElementById("pmsg");
+ if(!document.getElementById("pr").value.trim()||!document.getElementById("pc").checked){m.textContent="Write your request and tick the consent box to continue.";return}
+ m.textContent="This preview does not send or store requests yet. A secure backend will be connected before launch."};
+</script>
+</body>
+</html>
